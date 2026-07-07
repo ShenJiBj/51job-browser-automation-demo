@@ -1,0 +1,7 @@
+.cursor/
+chrome-profile/
+Schedule_Run/logs/
+Schedule_Run/state/
+inspect_*.mjs
+*.log
+*.tmp
